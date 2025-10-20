@@ -1,0 +1,136 @@
+HELP.md
+target/
+.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+build/
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### VS Code ###
+.vscode/
+# ======================
+# SO / generales
+# ======================
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.swp
+*.swo
+*.orig
+
+# ======================
+# Java / Build
+# ======================
+target/
+build/
+out/
+*.class
+
+# Maven / Gradle cache
+.gradle/
+# (No ignores para .mvn ni gradle wrapper; se deben versionar)
+# .mvn/  <-- NO ignorar
+# gradle/wrapper/gradle-wrapper.jar  <-- NO ignorar
+
+# Tests / Coverage
+surefire-reports/
+failsafe-reports/
+jacoco.exec
+/coverage/
+/test-output/
+
+# ======================
+# IDEs
+# ======================
+# IntelliJ
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse / STS
+.project
+.classpath
+.settings/
+.factorypath
+.apt_generated/
+.springBeans
+.sts4-cache/
+
+# VS Code
+.vscode/
+
+# ======================
+# Spring / Logs / DB embebidas
+# ======================
+spring.log
+logs/
+
+# H2 / SQLite files (por si usas en dev)
+*.h2.db
+*.mv.db
+*.trace.db
+*.db
+
+# ======================
+# Config local y secretos
+# ======================
+# Mantén en el repo SOLO ejemplos sin secretos.
+# Usa archivos *-local.* para tus credenciales reales.
+.env
+.env.*
+!.env.example
+
+application-local.properties
+application-local.yml
+application-*.local.properties
+application-*.local.yml
+
+# (opcional) si manejas secretos fuera de env vars y quieres evitar riesgos:
+# application.properties
+# application.yml
+
+# Certs / claves (AFIP u otros)
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.key
+*.pem
+*.crt
+*.csr
+*.der
+
+# ======================
+# Frontend (si tienes carpeta UI/Next/Vite)
+# ======================
+node_modules/
+dist/
+.next/
+.eslintcache
+.pnpm-store/
+.pnp.*
